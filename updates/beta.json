@@ -1,5 +1,16 @@
 {
   "schema": 1,
   "channel": "beta",
-  "release": null
+  "release": {
+    "version": "0.1.0",
+    "notes": "Primera beta de Ani-Me! para Windows x64.\n\n- Asistente de instalación en español, con elección de carpeta y acceso directo opcional al escritorio.\n- Bibliotecas incluidas. La instalación puede realizarse sin conexión.\n- Biblioteca, listas y progreso locales. El desinstalador conserva los datos.\n- Búsqueda en tiempo real, recomendaciones y selección de series para listas.\n\nEjecuta `Ani-Me-0.1.0-Windows-x64-Setup.exe` para instalar. El catálogo y la reproducción en línea requieren Internet.\n\nLa compilación se verificó en Wine con 96 pruebas automáticas y dos pruebas de interfaz y vídeo sintético. Se comprobaron instalación, reinstalación, accesos directos, rutas con tildes y desinstalación. Queda validar la reproducción con GPU y audio en Windows real.\n\nEsta beta se entrega sin firma digital y todavía no incluye inicio de sesión con Google Drive ni OneDrive. Windows puede mostrar una advertencia de editor desconocido.\n\nSe adjunta la suma SHA-256 para comprobar la integridad del instalador. En PowerShell puedes ejecutar `Get-FileHash -Algorithm SHA256 .\\Ani-Me-0.1.0-Windows-x64-Setup.exe` y comparar el resultado con el archivo `.sha256`.",
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.0/Ani-Me-0.1.0-Windows-x64-Setup.exe",
+        "sha256": "005d5010655d8d262cef405326d2c1c64a051a2089a1824ec61e6704956d0c71",
+        "size": 83147567,
+        "format": "windows_installer"
+      }
+    }
+  }
 }
