@@ -18,11 +18,12 @@
   <main id="contenido">
     <section class="hero wrap" aria-labelledby="titulo">
       <div class="hero-copy">
-        <p class="beta">Beta en preparación para Linux y Windows</p>
+        <p class="beta">Para Linux y Windows</p>
         <h1 id="titulo">Tu anime,<br>a tu ritmo.</h1>
-        <p class="intro">Una biblioteca para tus series. Un lugar para seguir tus episodios y volver justo donde lo dejaste.</p>
-        <a class="button" href="#sobre-la-app">Conoce Ani-Me!</a>
-        <p class="quiet">Sin una cuenta obligatoria. Con tus preferencias de audio y subtítulos.</p>
+        <p class="intro">Organiza tus series y continúa tus episodios donde lo dejaste.</p>
+        <button class="button download-button" type="button" disabled aria-describedby="descarga-estado">Descargar beta</button>
+        <p id="descarga-estado" class="download-note">Próximamente para Linux y Windows.</p>
+        <p class="quiet">Sin cuenta obligatoria. Audio y subtítulos a tu gusto.</p>
       </div>
       <div class="illustration" aria-label="Ejemplo ilustrativo del seguimiento de una serie">
         <span class="orbit orbit-one" aria-hidden="true"></span><span class="orbit orbit-two" aria-hidden="true"></span>
@@ -31,25 +32,16 @@
           <div class="demo-top"><span>Mi biblioteca</span><span class="demo-symbol" aria-hidden="true">▦</span></div>
           <div class="demo-art" aria-hidden="true"><div class="moon"></div><div class="mountain mountain-back"></div><div class="mountain"></div><span class="sun-line"></span></div>
           <div class="demo-info"><p>Tu próxima historia</p><h2>Continúa tu episodio</h2><div class="progress" aria-hidden="true"><span></span></div><div class="demo-bottom"><span>Episodio 4</span><span>08:24 / 24:00</span></div></div>
-          <p class="demo-caption">Vista ilustrativa del seguimiento de episodios</p>
+          <p class="demo-caption">Ejemplo de la biblioteca</p>
         </div>
       </div>
     </section>
-    <section id="sobre-la-app" class="about wrap" aria-labelledby="sobre-titulo">
-      <h2 id="sobre-titulo">Todo lo que sigues,<br>en su sitio.</h2>
-      <div class="feature-list">
-        <article><h3>Tu biblioteca</h3><p>Organiza series, crea listas y guarda favoritos. Consulta las temporadas y los episodios que te quedan por ver.</p></article>
-        <article><h3>Tu punto de partida</h3><p>Conserva el progreso de reproducción y los episodios vistos en tu equipo. Las recomendaciones se calculan localmente con tu biblioteca.</p></article>
-        <article><h3>Tus idiomas</h3><p>Elige las preferencias de audio y subtítulos. La disponibilidad de cada idioma depende de la fuente y del episodio.</p></article>
-      </div>
-    </section>
     <section id="sincronizacion" class="sync-section" aria-labelledby="sync-titulo">
-      <div class="wrap sync-layout">
-        <div><p class="section-note">Google Drive, solo si tú quieres</p><h2 id="sync-titulo">Cambia de equipo.<br>Sigue tu historia.</h2><p>Al conectar tu cuenta de Google desde los ajustes de Ani-Me!, puedes sincronizar la biblioteca, las listas, los favoritos, el progreso y los ajustes compatibles entre tus dispositivos.</p><a class="text-link" href="privacidad.html#google-drive">Qué datos se guardan en Drive</a></div>
-        <div class="sync-detail"><h3>Tu copia está en tu Drive</h3><p>Ani-Me! utiliza un espacio oculto de datos de la aplicación, separado de tus documentos habituales. El permiso solicitado es <code>drive.appdata</code>; no concede acceso general a tus archivos.</p><p>El inicio de sesión ocurre en Google. Ani-Me! recibe una autorización para sincronizar, no tu contraseña.</p><p>Puedes pausar la sincronización o desconectar la cuenta desde la app. La política explica cómo borrar los datos en la nube y revocar el permiso.</p></div>
+      <div class="wrap sync-brief">
+        <div><h2 id="sync-titulo">Tu biblioteca, contigo.</h2><p>Conecta Google Drive si quieres sincronizar tus series, listas y progreso entre dispositivos. Ani-Me! guarda su copia en un espacio propio, sin acceso general a tus archivos.</p></div>
+        <a class="text-link" href="privacidad.html#google-drive">Cómo usamos tus datos</a>
       </div>
     </section>
-    <section class="status wrap" aria-labelledby="estado-titulo"><div><h2 id="estado-titulo">Estamos preparando la beta.</h2><p>La primera beta se prepara para Linux y Windows. Todavía no hay una descarga pública disponible en esta página.</p></div><a class="text-link" href="mailto:ani-me-support@googlegroups.com">Contactar con soporte</a></section>
   </main>
   <footer class="footer wrap"><span>Ani-Me! · Proyecto independiente de Nuchifdz</span><div><a href="privacidad.html">Política de privacidad</a><a href="mailto:ani-me-support@googlegroups.com">Contacto</a></div><p>Ani-Me! no está afiliada a Google ni a los servicios de catálogo y reproducción que consulta.</p></footer>
 </body>

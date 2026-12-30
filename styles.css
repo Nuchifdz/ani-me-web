@@ -3,3 +3,13 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:3rem;padding-top:2.5rem}.hero-copy{max-width:600px}.illustration{width:min(440px,90%);margin:0 auto}.about,.sync-layout{gap:3rem;grid-template-columns:1fr}.about{padding-top:3rem}.sync-detail{padding-left:1.5rem}.status{align-items:flex-start;flex-direction:column;gap:1.5rem}.policy-grid{grid-template-columns:1fr;gap:2rem}.policy-nav ul{position:static;display:flex;gap:.5rem 1.3rem;flex-wrap:wrap}.policy-nav li{margin:0}}
 @media(max-width:480px){.wrap{width:calc(100% - 2.25rem)}.header{padding-block:1.5rem;gap:1rem;align-items:flex-start}.brand>img:first-child{width:120px}.brand-star{width:20px;height:20px}.header nav{gap:.65rem;flex-direction:column;font-size:.85rem}.header nav a{font-size:.85rem}.hero{padding-block:2rem 4rem}.hero h1{font-size:3.85rem}.intro{font-size:1.1rem}.hero-star{right:-10px;width:80px;height:80px}.illustration{padding:1.5rem .3rem}.orbit{inset:30px -8px}.demo-art{height:145px}.demo-info h2{font-size:1.5rem}.demo-info{padding:1rem}.demo-bottom{font-size:.8rem}.demo-caption{padding-inline:1rem}.sync-layout{padding-block:3rem}.policy-header{padding-top:2rem}.footer{flex-direction:column}.footer>div{flex-wrap:wrap}.policy-body th,.policy-body td{padding:.7rem .4rem}.policy-body table{font-size:.875rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Página principal resumida y descarga pendiente de la beta. */
+.download-button{font:inherit;font-weight:bold;border:0}
+.download-button:disabled{background:var(--lilac);color:var(--bg);cursor:not-allowed;opacity:.8}
+.download-note{font-size:.9rem;color:var(--lilac);margin:.65rem 0 0}
+.sync-brief{display:flex;align-items:center;justify-content:space-between;gap:3rem;padding-block:2.8rem}
+.sync-brief h2{font-size:2rem;margin-bottom:.8rem}
+.sync-brief p{color:var(--muted);max-width:65ch;margin-bottom:0}
+.sync-brief>a{flex-shrink:0}
+@media(max-width:850px){.sync-brief{flex-direction:column;align-items:flex-start;gap:1.2rem}}
