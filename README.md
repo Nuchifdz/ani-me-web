@@ -17,6 +17,6 @@ Son direcciones previstas, no una confirmación de publicación. Para Google, am
 
 ## Contenido
 
-HTML y CSS sin dependencias, scripts, analítica ni recursos remotos. Los gráficos de marca se copian de los SVG existentes de la app. La ilustración de la biblioteca es una composición de CSS marcada como ilustrativa, sin imágenes de series. La página ofrece el instalador Windows x64 de la beta 0.1.0 mediante una release pública de GitHub, junto con su suma SHA-256. El código de la app sigue en su repositorio privado.
+HTML y CSS sin dependencias, scripts, analítica ni recursos remotos. Los gráficos de marca se copian de los SVG existentes de la app. La ilustración de la biblioteca es una composición de CSS marcada como ilustrativa, sin imágenes de series. La página ofrece el instalador Windows x64 de la beta 0.1.1 mediante una release pública de GitHub, junto con su suma SHA-256. El código de la app sigue en su repositorio privado.
 
 El texto de privacidad refleja el almacenamiento local y el código de sincronización revisados el 30 de diciembre de 2026. Contacto público indicado por el responsable: `ani-me-support@googlegroups.com`. Antes de difundirlo, comprueba que ese grupo existe, admite correo del público y tiene permisos de archivo y miembros adecuados. Mantén la política actualizada cuando cambien los datos, los proveedores o la configuración del grupo.

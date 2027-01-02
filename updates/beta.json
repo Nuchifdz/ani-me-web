@@ -2,13 +2,13 @@
   "schema": 1,
   "channel": "beta",
   "release": {
-    "version": "0.1.0",
-    "notes": "Primera beta de Ani-Me! para Windows x64.\n\n- Asistente de instalación en español, con elección de carpeta y acceso directo opcional al escritorio.\n- Bibliotecas incluidas. La instalación puede realizarse sin conexión.\n- Biblioteca, listas y progreso locales. El desinstalador conserva los datos.\n- Búsqueda en tiempo real, recomendaciones y selección de series para listas.\n\nEjecuta `Ani-Me-0.1.0-Windows-x64-Setup.exe` para instalar. El catálogo y la reproducción en línea requieren Internet.\n\nLa compilación se verificó en Wine con 96 pruebas automáticas y dos pruebas de interfaz y vídeo sintético. Se comprobaron instalación, reinstalación, accesos directos, rutas con tildes y desinstalación. Queda validar la reproducción con GPU y audio en Windows real.\n\nEsta beta se entrega sin firma digital y todavía no incluye inicio de sesión con Google Drive ni OneDrive. Windows puede mostrar una advertencia de editor desconocido.\n\nSe adjunta la suma SHA-256 para comprobar la integridad del instalador. En PowerShell puedes ejecutar `Get-FileHash -Algorithm SHA256 .\\Ani-Me-0.1.0-Windows-x64-Setup.exe` y comparar el resultado con el archivo `.sha256`.",
+    "version": "0.1.1",
+    "notes": "Google Drive disponible en la beta de Windows.\n\nLa versión 0.1.1 incorpora el cliente OAuth de escritorio de Ani-Me!. Abre Ajustes → Sincronización → Iniciar sesión con Google y autoriza tu propia cuenta en el navegador. Usa la misma cuenta en Linux y Windows para sincronizar biblioteca, listas y progreso.\n\nEl instalador incluye únicamente el registro de la aplicación. Cada usuario inicia su propia sesión. OneDrive sigue sin configurar.\n\nInstala esta versión sobre la anterior en la misma carpeta. El asistente conserva la biblioteca local.\n\nSe verificaron en Wine las pruebas generales, la interfaz y la creación del enlace OAuth con el cliente incluido. El inicio de sesión completo y la sincronización entre equipos quedan pendientes de comprobar en Windows real. El instalador sigue sin firma digital.\n\nSe adjunta la suma SHA-256 del archivo para comprobar su integridad.",
     "platforms": {
       "windows-x86_64": {
-        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.0/Ani-Me-0.1.0-Windows-x64-Setup.exe",
-        "sha256": "005d5010655d8d262cef405326d2c1c64a051a2089a1824ec61e6704956d0c71",
-        "size": 83147567,
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.1/Ani-Me-0.1.1-Windows-x64-Setup.exe",
+        "sha256": "7e5165eb3a12afb46619416f0b007459005332e71a74965c37abae8cb0653547",
+        "size": 83144817,
         "format": "windows_installer"
       }
     }
