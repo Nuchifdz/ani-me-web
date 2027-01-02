@@ -13,3 +13,5 @@
 .sync-brief p{color:var(--muted);max-width:65ch;margin-bottom:0}
 .sync-brief>a{flex-shrink:0}
 @media(max-width:850px){.sync-brief{flex-direction:column;align-items:flex-start;gap:1.2rem}}
+
+.download-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}

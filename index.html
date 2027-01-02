@@ -19,12 +19,16 @@
   <main id="contenido">
     <section class="hero wrap" aria-labelledby="titulo">
       <div class="hero-copy">
-        <p class="beta">Beta disponible para Windows</p>
+        <p class="beta">Beta disponible para Windows y Linux</p>
         <h1 id="titulo">Tu anime,<br>a tu ritmo.</h1>
         <p class="intro">Organiza tus series y continúa tus episodios donde lo dejaste.</p>
-        <a class="button download-button" href="https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.1/Ani-Me-0.1.1-Windows-x64-Setup.exe" aria-describedby="descarga-estado">Descargar para Windows</a>
-        <p id="descarga-estado" class="download-note">Beta 0.1.1 · Windows de 64 bits · 79,3 MB<br>Asistente de instalación en español. Versión para Linux en preparación.</p>
-        <p class="quiet">Edición de prueba sin firma digital, comprobada en Wine. Pendiente de validación en Windows real. <a href="https://github.com/Nuchifdz/ani-me-web/releases/tag/v0.1.1">Notas de la versión y suma SHA-256</a>.</p>
+        <div class="download-actions">
+          <a class="button download-button" href="https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Windows-x64-Setup.exe" aria-describedby="descarga-estado">Descargar para Windows</a>
+          <a class="button download-button" href="https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Linux-x86_64.AppImage" aria-describedby="linux-estado">Descargar para Linux</a>
+        </div>
+        <p id="descarga-estado" class="download-note">Beta 0.1.5 · Windows de 64 bits · Asistente de instalación en español.</p>
+        <p id="linux-estado" class="download-note">Linux x86_64 · AppImage para CachyOS/Arch actualizados. Requiere GTK 4.12+, glibc 2.39+ y libmpv. <a href="https://github.com/Nuchifdz/ani-me-web/releases/tag/v0.1.5">Requisitos completos, notas y sumas SHA-256</a>.</p>
+        <p class="quiet">Beta comprobada en la VM de Windows y en CachyOS. El instalador Windows no tiene firma de editor. El acceso a los vídeos depende del proveedor y de la conexión.</p>
         <p class="quiet">Sin cuenta obligatoria. Audio y subtítulos a tu gusto.</p>
       </div>
       <div class="illustration" aria-label="Ejemplo ilustrativo del seguimiento de una serie">

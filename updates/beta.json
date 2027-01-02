@@ -2,13 +2,19 @@
   "schema": 1,
   "channel": "beta",
   "release": {
-    "version": "0.1.1",
-    "notes": "Google Drive disponible en la beta de Windows.\n\nLa versión 0.1.1 incorpora el cliente OAuth de escritorio de Ani-Me!. Abre Ajustes → Sincronización → Iniciar sesión con Google y autoriza tu propia cuenta en el navegador. Usa la misma cuenta en Linux y Windows para sincronizar biblioteca, listas y progreso.\n\nEl instalador incluye únicamente el registro de la aplicación. Cada usuario inicia su propia sesión. OneDrive sigue sin configurar.\n\nInstala esta versión sobre la anterior en la misma carpeta. El asistente conserva la biblioteca local.\n\nSe verificaron en Wine las pruebas generales, la interfaz y la creación del enlace OAuth con el cliente incluido. El inicio de sesión completo y la sincronización entre equipos quedan pendientes de comprobar en Windows real. El instalador sigue sin firma digital.\n\nSe adjunta la suma SHA-256 del archivo para comprobar su integridad.",
+    "version": "0.1.5",
+    "notes": "Ani-Me! 0.1.5: correcciones de Windows y primera beta descargable para CachyOS/Arch Linux.\n\n- Windows: controles de ventana nativos y contenido alineado al maximizar y restaurar.\n- Reproductor: ANGLE (libEGL y libGLESv2) incluido en el instalador Windows.\n- Biblioteca: el contador distingue series y listas.\n- Episodios: se mantiene el listado de metadatos cuando falla el proveedor, con un aviso.\n- Buscador: reconoce títulos combinados y variantes como Go-toubun/Gotoubun, y fuentes JSON expuestas.\n\nEn la VM de Windows se confirmó reproducción con la corrección del buscador, HenaoJara y una VPN conectada. Miruro seguía respondiendo HTTP 403. La disponibilidad depende de los proveedores y de la conexión; la VPN no garantiza el acceso.\n\nWindows x64: instala sobre la versión anterior en la misma carpeta. El asistente conserva la biblioteca local y la sesión. El instalador sigue sin firma de editor.\n\nLinux x86_64: AppImage probada en CachyOS/Arch actualizados. Utiliza las bibliotecas del sistema y requiere GTK 4.12+, glibc 2.39+, libmpv, libcurl, SQLite, OpenSSL, Python 3, curl y utilidades GNU. No se ha validado en otras distribuciones. Permite ejecutar el archivo tras descargarlo; sin FUSE, usa --appimage-extract-and-run. Incluye el registro de Google Drive; cada usuario inicia su propia sesión.\n\nUna copia Linux de desarrollo permite comprobar y descargar la actualización, pero no sustituye automáticamente su ejecutable. La AppImage permite actualizar su propio archivo tras confirmación y conserva una copia anterior. Publicar esta versión no actualiza ninguna instalación local.\n\nValidación: 100 pruebas de Linux, 99 de Windows, 10 del buscador, Clippy, comprobación de dependencias de ambos paquetes y apertura aislada de la AppImage. Los paquetes no incluyen bibliotecas personales ni sesiones.",
     "platforms": {
+      "linux-x86_64": {
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Linux-x86_64.AppImage",
+        "sha256": "f708030b411c69f259bfe09e4c2520bfd4b0102a84c6f8f3b6d9ad73580b23de",
+        "size": 2763256,
+        "format": "appimage"
+      },
       "windows-x86_64": {
-        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.1/Ani-Me-0.1.1-Windows-x64-Setup.exe",
-        "sha256": "7e5165eb3a12afb46619416f0b007459005332e71a74965c37abae8cb0653547",
-        "size": 83144817,
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Windows-x64-Setup.exe",
+        "sha256": "48a05e2e1dcdbd62ca60430fd7ea887bb4d5f1705fbc551d0d016b1e9a3b0f75",
+        "size": 86376383,
         "format": "windows_installer"
       }
     }
