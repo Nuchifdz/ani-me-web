@@ -2,19 +2,19 @@
   "schema": 1,
   "channel": "beta",
   "release": {
-    "version": "0.1.5",
-    "notes": "Ani-Me! 0.1.5: correcciones de Windows y primera beta descargable para CachyOS/Arch Linux.\n\n- Windows: controles de ventana nativos y contenido alineado al maximizar y restaurar.\n- Reproductor: ANGLE (libEGL y libGLESv2) incluido en el instalador Windows.\n- Biblioteca: el contador distingue series y listas.\n- Episodios: se mantiene el listado de metadatos cuando falla el proveedor, con un aviso.\n- Buscador: reconoce títulos combinados y variantes como Go-toubun/Gotoubun, y fuentes JSON expuestas.\n\nEn la VM de Windows se confirmó reproducción con la corrección del buscador, HenaoJara y una VPN conectada. Miruro seguía respondiendo HTTP 403. La disponibilidad depende de los proveedores y de la conexión; la VPN no garantiza el acceso.\n\nWindows x64: instala sobre la versión anterior en la misma carpeta. El asistente conserva la biblioteca local y la sesión. El instalador sigue sin firma de editor.\n\nLinux x86_64: AppImage probada en CachyOS/Arch actualizados. Utiliza las bibliotecas del sistema y requiere GTK 4.12+, glibc 2.39+, libmpv, libcurl, SQLite, OpenSSL, Python 3, curl y utilidades GNU. No se ha validado en otras distribuciones. Permite ejecutar el archivo tras descargarlo; sin FUSE, usa --appimage-extract-and-run. Incluye el registro de Google Drive; cada usuario inicia su propia sesión.\n\nUna copia Linux de desarrollo permite comprobar y descargar la actualización, pero no sustituye automáticamente su ejecutable. La AppImage permite actualizar su propio archivo tras confirmación y conserva una copia anterior. Publicar esta versión no actualiza ninguna instalación local.\n\nValidación: 100 pruebas de Linux, 99 de Windows, 10 del buscador, Clippy, comprobación de dependencias de ambos paquetes y apertura aislada de la AppImage. Los paquetes no incluyen bibliotecas personales ni sesiones.",
+    "version": "0.1.6",
+    "notes": "Ani-Me! 0.1.6 · Actualizaciones con reinicio automático.\n\n- Al iniciar se ofrece Actualizar o Ahora no. Rechazar una versión silencia solo esa versión en ese equipo; la siguiente vuelve a avisar.\n- Instalar y reiniciar guarda el estado y espera a que la app se cierre antes de sustituirla.\n- Linux AppImage: verifica la versión y las dependencias, sustituye el archivo en la misma ruta y abre la nueva app. Elimina la anterior al confirmar el arranque. Si el arranque falla, restaura la anterior.\n- Windows: verifica de nuevo el instalador, actualiza la misma carpeta y abre automáticamente la versión instalada. Los accesos directos conservan su ruta.\n- La biblioteca, las listas, el progreso y la sesión de Google se conservan. Se limpian los paquetes antiguos de la caché propia.\n\nIncluye las correcciones de reproducción y ventanas de 0.1.5. La disponibilidad del vídeo sigue dependiendo del proveedor y de la conexión; en la prueba de Windows funcionó HenaoJara con una VPN conectada.\n\nLinux x86_64: AppImage para CachyOS/Arch actualizados, con GTK 4.12+, glibc 2.39+, libmpv, libcurl, SQLite, OpenSSL, Python 3, curl y utilidades GNU del sistema. Sin FUSE puede usarse --appimage-extract-and-run. No se ha validado en otras distribuciones. La primera actualización desde una copia de desarrollo antigua requiere instalar la AppImage; esa copia no puede añadir por sí misma funciones nuevas a su ejecutable antiguo.\n\nWindows x64: asistente en español. La instalación normal puede hacerse sobre la anterior en la misma carpeta. El instalador sigue sin firma de editor.\n\nValidación: 104 pruebas de Linux, 104 de Windows, 13 de Python y Clippy. Se comprobó una actualización real de AppImage 0.1.5 a 0.1.6 con cierre, reapertura, conservación del progreso y retirada del ejecutable anterior. El aviso y sus botones se probaron en la interfaz con datos aislados.\n\nEn la VM de Windows se comprobó también el cierre normal, la instalación y reapertura de la versión 0.1.6, y que el ayudante termina mientras la app nueva sigue abierta.",
     "platforms": {
       "linux-x86_64": {
-        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Linux-x86_64.AppImage",
-        "sha256": "f708030b411c69f259bfe09e4c2520bfd4b0102a84c6f8f3b6d9ad73580b23de",
-        "size": 2763256,
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.6/Ani-Me-0.1.6-Linux-x86_64.AppImage",
+        "sha256": "d76777a5fd624afc121d1607328f24ace983fedea5fb50313c13ed89d944db87",
+        "size": 2779640,
         "format": "appimage"
       },
       "windows-x86_64": {
-        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.5/Ani-Me-0.1.5-Windows-x64-Setup.exe",
-        "sha256": "48a05e2e1dcdbd62ca60430fd7ea887bb4d5f1705fbc551d0d016b1e9a3b0f75",
-        "size": 86376383,
+        "url": "https://github.com/Nuchifdz/ani-me-web/releases/download/v0.1.6/Ani-Me-0.1.6-Windows-x64-Setup.exe",
+        "sha256": "898e0342f423fe6847a0999c99a2d4ef493bc4d89cabcea1b56fdece728e26cd",
+        "size": 86377596,
         "format": "windows_installer"
       }
     }
